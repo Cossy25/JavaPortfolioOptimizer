@@ -1,0 +1,6 @@
+// helloclass.java should contain:
+public class helloclass {
+    public static void main(String[] args) {
+        System.out.println("Hello World!");
+    }
+}

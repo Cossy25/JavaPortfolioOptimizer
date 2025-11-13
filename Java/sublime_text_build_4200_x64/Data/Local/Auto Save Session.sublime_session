@@ -1,0 +1,755 @@
+{
+	"file_history":
+	[
+		"/C/Users/user/Desktop/Masters/Part 2/Java/sublime_text_build_4200_x64/Data/Packages/User/JavaRun",
+		"/C/Users/user/Desktop/Masters/Part 2/HelloWorld.java",
+		"/C/Users/user/Desktop/Masters/Part 2/JavaRun.sublime-build",
+		"/C/Users/user/Desktop/Masters/Part 2/Java/class helloclas {"
+	],
+	"folder_history":
+	[
+	],
+	"last_version": 4200,
+	"last_window_id": 2,
+	"log_indexing": false,
+	"next_update_check": 1763122256,
+	"settings":
+	{
+		"new_window_full_screen": false,
+		"new_window_height": 599.0,
+		"new_window_maximized": false,
+		"new_window_position":
+		[
+			2325.0,
+			165.0
+		],
+		"new_window_settings":
+		{
+			"auto_complete":
+			{
+				"selected_items":
+				[
+				]
+			},
+			"build_system_choices":
+			[
+				[
+					[
+						[
+							"Packages/Java/Ant.sublime-build",
+							""
+						],
+						[
+							"Packages/Java/JavaC.sublime-build",
+							""
+						]
+					],
+					[
+						"Packages/Java/JavaC.sublime-build",
+						""
+					]
+				]
+			],
+			"build_varint": "",
+			"command_palette":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"console":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"distraction_free":
+			{
+				"menu_visible": true,
+				"show_minimap": false,
+				"show_open_files": false,
+				"show_tabs": false,
+				"side_bar_visible": false,
+				"status_bar_visible": false
+			},
+			"file_history":
+			[
+				"/C/Users/user/Desktop/Masters/Part 2/Java/sublime_text_build_4200_x64/Data/Packages/User/JavaRun",
+				"/C/Users/user/Desktop/Masters/Part 2/HelloWorld.java",
+				"/C/Users/user/Desktop/Masters/Part 2/JavaRun.sublime-build",
+				"/C/Users/user/Desktop/Masters/Part 2/Java/class helloclas {"
+			],
+			"find":
+			{
+				"height": 0.0
+			},
+			"find_in_files":
+			{
+				"height": 0.0,
+				"where_history":
+				[
+				]
+			},
+			"find_state":
+			{
+				"case_sensitive": false,
+				"find_history":
+				[
+				],
+				"highlight": true,
+				"in_selection": false,
+				"preserve_case": false,
+				"regex": false,
+				"replace_history":
+				[
+				],
+				"reverse": false,
+				"scrollbar_highlights": true,
+				"show_context": true,
+				"use_buffer2": true,
+				"use_gitignore": true,
+				"whole_word": false,
+				"wrap": true
+			},
+			"incremental_find":
+			{
+				"height": 0.0
+			},
+			"input":
+			{
+				"height": 0.0
+			},
+			"menu_visible": true,
+			"output.exec":
+			{
+				"height": 131.199996948,
+				"history":
+				[
+				]
+			},
+			"output.find_results":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"pinned_build_system": "",
+			"replace":
+			{
+				"height": 0.0
+			},
+			"save_all_on_build": true,
+			"select_file":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"select_project":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"select_symbol":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"show_minimap": true,
+			"show_open_files": false,
+			"show_tabs": true,
+			"side_bar_visible": true,
+			"side_bar_width": 150.0,
+			"status_bar_visible": true,
+			"template_settings":
+			{
+			}
+		},
+		"new_window_width": 798.0
+	},
+	"windows":
+	[
+		{
+			"auto_complete":
+			{
+				"selected_items":
+				[
+				]
+			},
+			"buffers":
+			[
+				{
+					"file": "/C/Users/user/Desktop/Masters/Part 2/HelloWorld.java",
+					"settings":
+					{
+						"buffer_size": 116,
+						"line_ending": "Windows"
+					},
+					"undo_stack":
+					[
+					]
+				},
+				{
+					"file": "/C/Users/user/Desktop/Masters/Part 2/PortfolioOptimizer.java",
+					"settings":
+					{
+						"buffer_size": 5534,
+						"encoding": "UTF-8",
+						"line_ending": "Windows",
+						"name": "/**"
+					},
+					"undo_stack":
+					[
+						[
+							1,
+							1,
+							"paste",
+							null,
+							"AQAAAAAAAAAAAAAArBQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							21,
+							1,
+							"right_delete",
+							null,
+							"AQAAAAAAAAAAAAAAAAAAAAAAAADhFAAALyoqCiAqIEphdmEgUHJvZ3JhbSBmb3IgUG9ydGZvbGlvIE9wdGltaXphdGlvbiAoTWluaW11bSBWYXJpYW5jZSBQb3J0Zm9saW8pCiAqIEltcGxlbWVudHMgTW9kZXJuIFBvcnRmb2xpbyBUaGVvcnkgKE1QVCkgdG8gZmluZCB0aGUgYXNzZXQgd2VpZ2h0cwogKiB0aGF0IG1pbmltaXplIG92ZXJhbGwgcG9ydGZvbGlvIHJpc2sgKHZhcmlhbmNlKSBmb3IgdHdvIGFzc2V0cy4KICovCmNsYXNzIFBvcnRmb2xpb09wdGltaXplciB7CiAgICAKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBtYWluKFN0cmluZ1tdIGFyZ3MpIHsKICAgICAgICBTeXN0ZW0ub3V0LnByaW50bG4oIj09PSBNSU5JTVVNIFZBUklBTkNFIFBPUlRGT0xJTyBPUFRJTUlaRVIgPT09XG4iKTsKICAgICAgICAKICAgICAgICAvLyAtLS0gVGVzdCBDYXNlcyAtLS0KICAgICAgICAKICAgICAgICAvLyBUZXN0IENhc2UgMTogU3RhbmRhcmQgUG9ydGZvbGlvCiAgICAgICAgU3lzdGVtLm91dC5wcmludGxuKCJURVNUIENBU0UgMTogU3RhbmRhcmQgUG9ydGZvbGlvIChUZWNoIFN0b2NrIHZzIEVuZXJneSBTdG9jaykiKTsKICAgICAgICBvcHRpbWl6ZVBvcnRmb2xpbygKICAgICAgICAgICAgMC4wOCwgIC8vIEFzc2V0IDEgUmV0dXJuICg4JSkKICAgICAgICAgICAgMC4xMiwgIC8vIEFzc2V0IDIgUmV0dXJuICgxMiUpCiAgICAgICAgICAgIDAuMTUsICAvLyBBc3NldCAxIFN0ZCBEZXYgKDE1JSkKICAgICAgICAgICAgMC4yMCwgIC8vIEFzc2V0IDIgU3RkIERldiAoMjAlKQogICAgICAgICAgICAwLjMsICAgLy8gQ29ycmVsYXRpb24KICAgICAgICAgICAgIlRlY2ggU3RvY2siLCAKICAgICAgICAgICAgIkVuZXJneSBTdG9jayIKICAgICAgICApOwogICAgICAgIAogICAgICAgIC8vIFRlc3QgQ2FzZSAyOiBIaWdobHkgY29ycmVsYXRlZCBhc3NldHMgKExvdyBkaXZlcnNpZmljYXRpb24pCiAgICAgICAgU3lzdGVtLm91dC5wcmludGxuKCJcblRFU1QgQ0FTRSAyOiBIaWdobHkgQ29ycmVsYXRlZCBBc3NldHMgKEJhbmsgQSB2cyBCYW5rIEIpIik7CiAgICAgICAgb3B0aW1pemVQb3J0Zm9saW8oMC4xMCwgMC4xMSwgMC4xOCwgMC4xOSwgMC44LCAiQmFuayBBIiwgIkJhbmsgQiIpOwogICAgICAgIAogICAgICAgIC8vIFRlc3QgQ2FzZSAzOiBOZWdhdGl2ZWx5IGNvcnJlbGF0ZWQgYXNzZXRzIChNYXhpbXVtIGRpdmVyc2lmaWNhdGlvbikKICAgICAgICBTeXN0ZW0ub3V0LnByaW50bG4oIlxuVEVTVCBDQVNFIDM6IE5lZ2F0aXZlbHkgQ29ycmVsYXRlZCBBc3NldHMgKEJvbmRzIHZzIEdvbGQpIik7CiAgICAgICAgb3B0aW1pemVQb3J0Zm9saW8oMC4wNiwgMC4wOSwgMC4xMiwgMC4yNSwgLTAuNCwgIkJvbmRzIiwgIkdvbGQiKTsKICAgICAgICAKICAgICAgICAvLyAtLS0gQWRkaXRpb25hbCBBbmFseXNpcyAtLS0KICAgICAgICBTeXN0ZW0ub3V0LnByaW50bG4oIlxuPT09IENPUlJFTEFUSU9OIElNUEFDVCBBTkFMWVNJUyA9PT0iKTsKICAgICAgICBjb21wYXJlQ29ycmVsYXRpb25JbXBhY3QoKTsKICAgICAgICAKICAgICAgICBTeXN0ZW0ub3V0LnByaW50bG4oIlxuPT09IFBST0dSQU0gQ09NUExFVEVEID09PSIpOwogICAgfQogICAgCiAgICAvKioKICAgICAqIENhbGN1bGF0ZXMgdGhlIG1pbmltdW0gdmFyaWFuY2Ugd2VpZ2h0cyBhbmQgcG9ydGZvbGlvIHN0YXRpc3RpY3MgZm9yIHR3byBhc3NldHMuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBvcHRpbWl6ZVBvcnRmb2xpbyhkb3VibGUgcmV0dXJuMSwgZG91YmxlIHJldHVybjIsIGRvdWJsZSBzdGQxLCBkb3VibGUgc3RkMiwgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRvdWJsZSBjb3JyZWxhdGlvbiwgU3RyaW5nIGFzc2V0MU5hbWUsIFN0cmluZyBhc3NldDJOYW1lKSB7CiAgICAgICAgCiAgICAgICAgLy8gMS4gQ2FsY3VsYXRlIENvdmFyaWFuY2U6IENvdigxLCAyKSA9IENvcnIoMSwgMikgKiBTdGREZXYoMSkgKiBTdGREZXYoMikKICAgICAgICBkb3VibGUgY292YXJpYW5jZSA9IGNvcnJlbGF0aW9uICogc3RkMSAqIHN0ZDI7CiAgICAgICAgCiAgICAgICAgLy8gMi4gQ2FsY3VsYXRlIE9wdGltYWwgV2VpZ2h0IGZvciBNaW5pbXVtIFZhcmlhbmNlICh3MSkKICAgICAgICAvLyBGb3JtdWxhOiB3MSA9ICjPg+KCgsKyIC0gz4PigoHigoIpIC8gKM+D4oKBwrIgKyDPg+KCgsKyIC0gMs+D4oKB4oKCKQogICAgICAgIGRvdWJsZSBudW1lcmF0b3IgPSBzdGQyICogc3RkMiAtIGNvdmFyaWFuY2U7CiAgICAgICAgZG91YmxlIGRlbm9taW5hdG9yID0gc3RkMSAqIHN0ZDEgKyBzdGQyICogc3RkMiAtIDIgKiBjb3ZhcmlhbmNlOwogICAgICAgIAogICAgICAgIGRvdWJsZSB3ZWlnaHQxID0gbnVtZXJhdG9yIC8gZGVub21pbmF0b3I7CiAgICAgICAgZG91YmxlIHdlaWdodDIgPSAxIC0gd2VpZ2h0MTsKICAgICAgICAKICAgICAgICAvLyBDb25zdHJhaW50OiBFbnN1cmUgd2VpZ2h0cyBhcmUgYmV0d2VlbiAwIGFuZCAxIChubyBzaG9ydCBzZWxsaW5nKQogICAgICAgIHdlaWdodDEgPSBNYXRoLm1heCgwLCBNYXRoLm1pbigxLCB3ZWlnaHQxKSk7CiAgICAgICAgd2VpZ2h0MiA9IDEgLSB3ZWlnaHQxOyAKICAgICAgICAKICAgICAgICAvLyAzLiBDYWxjdWxhdGUgUG9ydGZvbGlvIEV4cGVjdGVkIFJldHVybjogRVtScF0gPSB34oKBRVtS4oKBXSArIHfigoJFW1LigoJdCiAgICAgICAgZG91YmxlIHBvcnRmb2xpb1JldHVybiA9IHdlaWdodDEgKiByZXR1cm4xICsgd2VpZ2h0MiAqIHJldHVybjI7CiAgICAgICAgCiAgICAgICAgLy8gNC4gQ2FsY3VsYXRlIFBvcnRmb2xpbyBSaXNrIChTdGQgRGV2KQogICAgICAgIC8vIFZhcmlhbmNlOiB34oKBwrLPg+KCgcKyICsgd+KCgsKyz4PigoLCsiArIDJ34oKBd+KCgs+D4oKB4oKCCiAgICAgICAgZG91YmxlIHBvcnRmb2xpb1ZhcmlhbmNlID0gd2VpZ2h0MSAqIHdlaWdodDEgKiBzdGQxICogc3RkMSArCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB3ZWlnaHQyICogd2VpZ2h0MiAqIHN0ZDIgKiBzdGQyICsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDIgKiB3ZWlnaHQxICogd2VpZ2h0MiAqIGNvdmFyaWFuY2U7CiAgICAgICAgZG91YmxlIHBvcnRmb2xpb1N0ZCA9IE1hdGguc3FydChwb3J0Zm9saW9WYXJpYW5jZSk7CiAgICAgICAgCiAgICAgICAgLy8gNS4gQ2FsY3VsYXRlIERpdmVyc2lmaWNhdGlvbiBCZW5lZml0CiAgICAgICAgZG91YmxlIHdlaWdodGVkQXZnU3RkID0gd2VpZ2h0MSAqIHN0ZDEgKyB3ZWlnaHQyICogc3RkMjsKICAgICAgICBkb3VibGUgZGl2ZXJzaWZpY2F0aW9uQmVuZWZpdCA9IHdlaWdodGVkQXZnU3RkIC0gcG9ydGZvbGlvU3RkOwogICAgICAgIAogICAgICAgIC8vIC0tLSBEaXNwbGF5IFJlc3VsdHMgLS0tCiAgICAgICAgU3lzdGVtLm91dC5wcmludGYoIiAgQ29ycmVsYXRpb246ICUuMWZcbiIsIGNvcnJlbGF0aW9uKTsKICAgICAgICBTeXN0ZW0ub3V0LnByaW50ZigiICAlcyBXZWlnaHQgKHcxKTogJS4xZiUlXG4iLCBhc3NldDFOYW1lLCB3ZWlnaHQxICogMTAwKTsKICAgICAgICBTeXN0ZW0ub3V0LnByaW50ZigiICAlcyBXZWlnaHQgKHcyKTogJS4xZiUlXG4iLCBhc3NldDJOYW1lLCB3ZWlnaHQyICogMTAwKTsKICAgICAgICBTeXN0ZW0ub3V0LnByaW50ZigiICBFeHBlY3RlZCBSZXR1cm46ICUuMmYlJVxuIiwgcG9ydGZvbGlvUmV0dXJuICogMTAwKTsKICAgICAgICBTeXN0ZW0ub3V0LnByaW50ZigiICBQb3J0Zm9saW8gUmlzayAoU3RkIERldik6ICUuMmYlJVxuIiwgcG9ydGZvbGlvU3RkICogMTAwKTsKICAgICAgICBTeXN0ZW0ub3V0LnByaW50ZigiICBEaXZlcnNpZmljYXRpb24gQmVuZWZpdDogJS4yZiUlXG4iLCBkaXZlcnNpZmljYXRpb25CZW5lZml0ICogMTAwKTsKICAgIH0KICAgIAogICAgLyoqCiAgICAgKiBDb21wYXJlcyB0aGUgaW1wYWN0IG9mIGRpZmZlcmVudCBjb3JyZWxhdGlvbiBsZXZlbHMgb24gcG9ydGZvbGlvIHJpc2sgKGZvciBzdWJtaXNzaW9uIGFuYWx5c2lzKS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyB2b2lkIGNvbXBhcmVDb3JyZWxhdGlvbkltcGFjdCgpIHsKICAgICAgICBTeXN0ZW0ub3V0LnByaW50bG4oIkJhc2UgQXNzZXRzOiBSMT04JSwgUjI9MTIlLCBTRDE9MTUlLCBTRDI9MjAlIik7CiAgICAgICAgU3lzdGVtLm91dC5wcmludGxuKCJDb3JyIHwgV2VpZ2h0MSB8IFdlaWdodDIgfCBSZXR1cm4gfCBSaXNrIHwgQmVuZWZpdCIpOwogICAgICAgIFN5c3RlbS5vdXQucHJpbnRsbigiLS0tLS18LS0tLS0tLS0tfC0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS18LS0tLS0tLS0iKTsKICAgICAgICAKICAgICAgICBkb3VibGUgcjEgPSAwLjA4LCByMiA9IDAuMTIsIHNkMSA9IDAuMTUsIHNkMiA9IDAuMjA7CiAgICAgICAgZG91YmxlW10gY29ycmVsYXRpb25zID0gey0wLjUsIDAuMCwgMC41LCAxLjB9OwogICAgICAgIAogICAgICAgIGZvciAoZG91YmxlIGNvcnIgOiBjb3JyZWxhdGlvbnMpIHsKICAgICAgICAgICAgZG91YmxlIGNvdmFyaWFuY2UgPSBjb3JyICogc2QxICogc2QyOwogICAgICAgICAgICBkb3VibGUgbnVtZXJhdG9yID0gc2QyICogc2QyIC0gY292YXJpYW5jZTsKICAgICAgICAgICAgZG91YmxlIGRlbm9taW5hdG9yID0gc2QxICogc2QxICsgc2QyICogc2QyIC0gMiAqIGNvdmFyaWFuY2U7CiAgICAgICAgICAgIAogICAgICAgICAgICBkb3VibGUgdzEgPSBudW1lcmF0b3IgLyBkZW5vbWluYXRvcjsKICAgICAgICAgICAgdzEgPSBNYXRoLm1heCgwLCBNYXRoLm1pbigxLCB3MSkpOwogICAgICAgICAgICBkb3VibGUgdzIgPSAxIC0gdzE7CiAgICAgICAgICAgIAogICAgICAgICAgICBkb3VibGUgcFJldHVybiA9IHcxICogcjEgKyB3MiAqIHIyOwogICAgICAgICAgICBkb3VibGUgcFZhcmlhbmNlID0gdzEgKiB3MSAqIHNkMSAqIHNkMSArIHcyICogdzIgKiBzZDIgKiBzZDIgKyAyICogdzEgKiB3MiAqIGNvdmFyaWFuY2U7CiAgICAgICAgICAgIGRvdWJsZSBwU3RkID0gTWF0aC5zcXJ0KHBWYXJpYW5jZSk7CiAgICAgICAgICAgIGRvdWJsZSBhdmdTdGQgPSB3MSAqIHNkMSArIHcyICogc2QyOwogICAgICAgICAgICBkb3VibGUgYmVuZWZpdCA9IGF2Z1N0ZCAtIHBTdGQ7CiAgICAgICAgICAgIAogICAgICAgICAgICBTeXN0ZW0ub3V0LnByaW50ZigiJS4xZiB8ICUuMGYlJSAgfCAlLjBmJSUgIHwgJS4yZiUlIHwgJS4yZiUlIHwgJS4yZiUlXG4iLCAKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvcnIsIHcxICogMTAwLCB3MiAqIDEwMCwgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwUmV0dXJuICogMTAwLCBwU3RkICogMTAwLCBiZW5lZml0ICogMTAwKTsKICAgICAgICB9CiAgICB9Cn0",
+							"AQAAAAAAAAABAAAAAAAAAAAAAACsFAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							22,
+							1,
+							"paste",
+							null,
+							"AQAAAAAAAAAAAAAA4RUAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							41,
+							1,
+							"left_delete",
+							null,
+							"AQAAANgAAAAAAAAA2AAAAAAAAAA/AAAAKiBOT1RFOiBFbnN1cmUgdGhpcyBmaWxlIGlzIHNhdmVkIGFzICdQb3J0Zm9saW9PcHRpbWl6ZXIuamF2YScu",
+							"AQAAAAAAAAABAAAAFwEAAAAAAADYAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							42,
+							4,
+							"left_delete",
+							null,
+							"BAAAANcAAAAAAAAA1wAAAAAAAAABAAAAINYAAAAAAAAA1gAAAAAAAAABAAAAKtUAAAAAAAAA1QAAAAAAAAABAAAAINQAAAAAAAAA1AAAAAAAAAABAAAACg",
+							"AQAAAAAAAAABAAAA2AAAAAAAAADYAAAAAAAAAAAAAAAAAPC/"
+						]
+					]
+				},
+				{
+					"file": "/C/Users/user/Desktop/Masters/Part 2/.github/workflows/run-optimizer.yml",
+					"settings":
+					{
+						"buffer_size": 897,
+						"encoding": "UTF-8",
+						"line_ending": "Windows",
+						"name": "name: Java Portfolio Optimizer Results"
+					},
+					"undo_stack":
+					[
+						[
+							6,
+							1,
+							"paste",
+							null,
+							"AQAAAAAAAAAAAAAAgQMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+						]
+					]
+				},
+				{
+					"file": "/C/Users/user/Desktop/Masters/Part 2/.gitignore",
+					"settings":
+					{
+						"buffer_size": 227,
+						"encoding": "UTF-8",
+						"line_ending": "Windows",
+						"name": "# Compiled Java files"
+					},
+					"undo_stack":
+					[
+						[
+							5,
+							1,
+							"paste",
+							null,
+							"AQAAAAAAAAAAAAAA4wAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+						]
+					]
+				},
+				{
+					"file": "/C/Users/user/Desktop/Masters/Part 2/InteractiveOptimizer.java",
+					"settings":
+					{
+						"buffer_size": 5305,
+						"encoding": "UTF-8",
+						"line_ending": "Windows",
+						"name": "import java.util.Scanner;"
+					},
+					"undo_stack":
+					[
+						[
+							1,
+							1,
+							"paste",
+							null,
+							"AQAAAAAAAAAAAAAA0RIAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							8,
+							1,
+							"right_delete",
+							null,
+							"AQAAAAAAAAAAAAAAAAAAAAAAAADSEgAAaW1wb3J0IGphdmEudXRpbC5TY2FubmVyOwoKLyoqCiAqIEludGVyYWN0aXZlIFBvcnRmb2xpbyBPcHRpbWl6ZXIgKE1pbmltdW0gVmFyaWFuY2UgUG9ydGZvbGlvKQogKiBQcm9tcHRzIHRoZSB1c2VyIGZvciByZXR1cm5zLCBzdGFuZGFyZCBkZXZpYXRpb25zLCBhbmQgY29ycmVsYXRpb24gZm9yIHR3byBhc3NldHMuCiAqIE5PVEU6IFNhdmUgdGhpcyBmaWxlIGFzICdJbnRlcmFjdGl2ZU9wdGltaXplci5qYXZhJy4KICovCmNsYXNzIEludGVyYWN0aXZlT3B0aW1pemVyIHsKICAgIAogICAgcHVibGljIHN0YXRpYyB2b2lkIG1haW4oU3RyaW5nW10gYXJncykgewogICAgICAgIC8vIEluaXRpYWxpemUgU2Nhbm5lciBmb3IgdXNlciBpbnB1dAogICAgICAgIFNjYW5uZXIgc2Nhbm5lciA9IG5ldyBTY2FubmVyKFN5c3RlbS5pbik7CiAgICAgICAgCiAgICAgICAgU3lzdGVtLm91dC5wcmludGxuKCI9PT0gSU5URVJBQ1RJVkUgUE9SVEZPTElPIE9QVElNSVpFUiA9PT0iKTsKICAgICAgICBTeXN0ZW0ub3V0LnByaW50bG4oIkVudGVyIGFzc2V0IGRhdGEgYXMgREVDSU1BTCAoZS5nLiwgMC4xMCBmb3IgMTAlIG9yIDAuNSBmb3IgNTAlKS5cbiIpOwogICAgICAgIAogICAgICAgIC8vIC0tLSAxLiBHZXQgQXNzZXQgMSBEYXRhIC0tLQogICAgICAgIFN5c3RlbS5vdXQucHJpbnRsbigiLS0tIEFzc2V0IDEgRGF0YSAtLS0iKTsKICAgICAgICBTeXN0ZW0ub3V0LnByaW50KCJFbnRlciBBc3NldCAxIE5hbWU6ICIpOwogICAgICAgIFN0cmluZyBhc3NldDFOYW1lID0gc2Nhbm5lci5uZXh0TGluZSgpOwogICAgICAgIAogICAgICAgIGRvdWJsZSByZXR1cm4xID0gZ2V0RG91YmxlSW5wdXQoc2Nhbm5lciwgIkVudGVyIEV4cGVjdGVkIFJldHVybiBmb3IgIiArIGFzc2V0MU5hbWUgKyAiOiAiKTsKICAgICAgICBkb3VibGUgc3RkMSA9IGdldERvdWJsZUlucHV0KHNjYW5uZXIsICJFbnRlciBTdGFuZGFyZCBEZXZpYXRpb24gKFJpc2spIGZvciAiICsgYXNzZXQxTmFtZSArICI6ICIpOwogICAgICAgIAogICAgICAgIC8vIC0tLSAyLiBHZXQgQXNzZXQgMiBEYXRhIC0tLQogICAgICAgIFN5c3RlbS5vdXQucHJpbnRsbigiXG4tLS0gQXNzZXQgMiBEYXRhIC0tLSIpOwogICAgICAgIFN5c3RlbS5vdXQucHJpbnQoIkVudGVyIEFzc2V0IDIgTmFtZTogIik7CiAgICAgICAgU3RyaW5nIGFzc2V0Mk5hbWUgPSBzY2FubmVyLm5leHRMaW5lKCk7CiAgICAgICAgCiAgICAgICAgZG91YmxlIHJldHVybjIgPSBnZXREb3VibGVJbnB1dChzY2FubmVyLCAiRW50ZXIgRXhwZWN0ZWQgUmV0dXJuIGZvciAiICsgYXNzZXQyTmFtZSArICI6ICIpOwogICAgICAgIGRvdWJsZSBzdGQyID0gZ2V0RG91YmxlSW5wdXQoc2Nhbm5lciwgIkVudGVyIFN0YW5kYXJkIERldmlhdGlvbiAoUmlzaykgZm9yICIgKyBhc3NldDJOYW1lICsgIjogIik7CiAgICAgICAgCiAgICAgICAgLy8gLS0tIDMuIEdldCBSZWxhdGlvbnNoaXAgRGF0YSAtLS0KICAgICAgICBTeXN0ZW0ub3V0LnByaW50bG4oIlxuLS0tIFJlbGF0aW9uc2hpcCBEYXRhIC0tLSIpOwogICAgICAgIGRvdWJsZSBjb3JyZWxhdGlvbiA9IGdldERvdWJsZUlucHV0KHNjYW5uZXIsICJFbnRlciBDb3JyZWxhdGlvbiBDb2VmZmljaWVudCAoYmV0d2VlbiAtMS4wIGFuZCAxLjApOiAiKTsKICAgICAgICAKICAgICAgICAvLyBDbG9zZSB0aGUgc2Nhbm5lcgogICAgICAgIHNjYW5uZXIuY2xvc2UoKTsKICAgICAgICAKICAgICAgICBTeXN0ZW0ub3V0LnByaW50bG4oIlxuPT09IENBTENVTEFUSU5HIE9QVElNQUwgUE9SVEZPTElPID09PSIpOwogICAgICAgIAogICAgICAgIC8vIENhbGwgdGhlIG9wdGltaXphdGlvbiBtZXRob2QKICAgICAgICBvcHRpbWl6ZVBvcnRmb2xpbyhyZXR1cm4xLCByZXR1cm4yLCBzdGQxLCBzdGQyLCBjb3JyZWxhdGlvbiwgYXNzZXQxTmFtZSwgYXNzZXQyTmFtZSk7CiAgICAgICAgCiAgICAgICAgU3lzdGVtLm91dC5wcmludGxuKCJcbj09PSBPUFRJTUlaQVRJT04gQ09NUExFVEUgPT09Iik7CiAgICB9CiAgICAKICAgIC8qKgogICAgICogSGVscGVyIG1ldGhvZCB0byBzYWZlbHkgZ2V0IGEgZG91YmxlIGlucHV0IGZyb20gdGhlIHVzZXIuCiAgICAgKi8KICAgIHByaXZhdGUgc3RhdGljIGRvdWJsZSBnZXREb3VibGVJbnB1dChTY2FubmVyIHNjYW5uZXIsIFN0cmluZyBwcm9tcHQpIHsKICAgICAgICBTeXN0ZW0ub3V0LnByaW50KHByb21wdCk7CiAgICAgICAgd2hpbGUgKCFzY2FubmVyLmhhc05leHREb3VibGUoKSkgewogICAgICAgICAgICBTeXN0ZW0ub3V0LnByaW50bG4oIkludmFsaWQgaW5wdXQuIFBsZWFzZSBlbnRlciBhIG51bWJlci4iKTsKICAgICAgICAgICAgU3lzdGVtLm91dC5wcmludChwcm9tcHQpOwogICAgICAgICAgICBzY2FubmVyLm5leHQoKTsgLy8gY2xlYXIgdGhlIGludmFsaWQgaW5wdXQKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHNjYW5uZXIubmV4dERvdWJsZSgpOwogICAgfQogICAgCiAgICAvKioKICAgICAqIENhbGN1bGF0ZXMgdGhlIG1pbmltdW0gdmFyaWFuY2Ugd2VpZ2h0cyBhbmQgcG9ydGZvbGlvIHN0YXRpc3RpY3MuCiAgICAgKiAoVGhpcyBpcyB0aGUgc2FtZSBjb3JlIGxvZ2ljIGZyb20geW91ciBwcmV2aW91cyBhc3NpZ25tZW50KS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyB2b2lkIG9wdGltaXplUG9ydGZvbGlvKGRvdWJsZSByZXR1cm4xLCBkb3VibGUgcmV0dXJuMiwgZG91YmxlIHN0ZDEsIGRvdWJsZSBzdGQyLCAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZG91YmxlIGNvcnJlbGF0aW9uLCBTdHJpbmcgYXNzZXQxTmFtZSwgU3RyaW5nIGFzc2V0Mk5hbWUpIHsKICAgICAgICAKICAgICAgICAvLyAxLiBDYWxjdWxhdGUgQ292YXJpYW5jZQogICAgICAgIGRvdWJsZSBjb3ZhcmlhbmNlID0gY29ycmVsYXRpb24gKiBzdGQxICogc3RkMjsKICAgICAgICAKICAgICAgICAvLyAyLiBDYWxjdWxhdGUgT3B0aW1hbCBXZWlnaHQgZm9yIE1pbmltdW0gVmFyaWFuY2UgKHcxKQogICAgICAgIGRvdWJsZSBudW1lcmF0b3IgPSBzdGQyICogc3RkMiAtIGNvdmFyaWFuY2U7CiAgICAgICAgZG91YmxlIGRlbm9taW5hdG9yID0gc3RkMSAqIHN0ZDEgKyBzdGQyICogc3RkMiAtIDIgKiBjb3ZhcmlhbmNlOwogICAgICAgIAogICAgICAgIGRvdWJsZSB3ZWlnaHQxID0gKGRlbm9taW5hdG9yICE9IDApID8gKG51bWVyYXRvciAvIGRlbm9taW5hdG9yKSA6IDAuNTsgLy8gQXZvaWQgZGl2aXNpb24gYnkgemVybwogICAgICAgIGRvdWJsZSB3ZWlnaHQyID0gMSAtIHdlaWdodDE7CiAgICAgICAgCiAgICAgICAgLy8gQ29uc3RyYWludDogRW5zdXJlIHdlaWdodHMgYXJlIGJldHdlZW4gMCBhbmQgMSAobm8gc2hvcnQgc2VsbGluZykKICAgICAgICB3ZWlnaHQxID0gTWF0aC5tYXgoMCwgTWF0aC5taW4oMSwgd2VpZ2h0MSkpOwogICAgICAgIHdlaWdodDIgPSAxIC0gd2VpZ2h0MTsgCiAgICAgICAgCiAgICAgICAgLy8gMy4gQ2FsY3VsYXRlIFBvcnRmb2xpbyBFeHBlY3RlZCBSZXR1cm4KICAgICAgICBkb3VibGUgcG9ydGZvbGlvUmV0dXJuID0gd2VpZ2h0MSAqIHJldHVybjEgKyB3ZWlnaHQyICogcmV0dXJuMjsKICAgICAgICAKICAgICAgICAvLyA0LiBDYWxjdWxhdGUgUG9ydGZvbGlvIFJpc2sgKFN0ZCBEZXYpCiAgICAgICAgZG91YmxlIHBvcnRmb2xpb1ZhcmlhbmNlID0gd2VpZ2h0MSAqIHdlaWdodDEgKiBzdGQxICogc3RkMSArCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB3ZWlnaHQyICogd2VpZ2h0MiAqIHN0ZDIgKiBzdGQyICsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDIgKiB3ZWlnaHQxICogd2VpZ2h0MiAqIGNvdmFyaWFuY2U7CiAgICAgICAgZG91YmxlIHBvcnRmb2xpb1N0ZCA9IE1hdGguc3FydChwb3J0Zm9saW9WYXJpYW5jZSk7CiAgICAgICAgCiAgICAgICAgLy8gNS4gQ2FsY3VsYXRlIERpdmVyc2lmaWNhdGlvbiBCZW5lZml0CiAgICAgICAgZG91YmxlIHdlaWdodGVkQXZnU3RkID0gd2VpZ2h0MSAqIHN0ZDEgKyB3ZWlnaHQyICogc3RkMjsKICAgICAgICBkb3VibGUgZGl2ZXJzaWZpY2F0aW9uQmVuZWZpdCA9IHdlaWdodGVkQXZnU3RkIC0gcG9ydGZvbGlvU3RkOwogICAgICAgIAogICAgICAgIC8vIC0tLSBEaXNwbGF5IFJlc3VsdHMgLS0tCiAgICAgICAgU3lzdGVtLm91dC5wcmludGxuKCJcbi0tLSBSRVNVTFRTIChNaW5pbXVtIFZhcmlhbmNlIFBvcnRmb2xpbykgLS0tIik7CiAgICAgICAgU3lzdGVtLm91dC5wcmludGYoIkFzc2V0czogJXMgdnMgJXNcbiIsIGFzc2V0MU5hbWUsIGFzc2V0Mk5hbWUpOwogICAgICAgIFN5c3RlbS5vdXQucHJpbnRmKCJDb3JyZWxhdGlvbiAoz4EpOiAlLjJmXG4iLCBjb3JyZWxhdGlvbik7CiAgICAgICAgU3lzdGVtLm91dC5wcmludGYoIk9wdGltYWwgJXMgV2VpZ2h0ICh3MSk6ICUuMWYlJVxuIiwgYXNzZXQxTmFtZSwgd2VpZ2h0MSAqIDEwMCk7CiAgICAgICAgU3lzdGVtLm91dC5wcmludGYoIk9wdGltYWwgJXMgV2VpZ2h0ICh3Mik6ICUuMWYlJVxuIiwgYXNzZXQyTmFtZSwgd2VpZ2h0MiAqIDEwMCk7CiAgICAgICAgU3lzdGVtLm91dC5wcmludGYoIkV4cGVjdGVkIFBvcnRmb2xpbyBSZXR1cm46ICUuMmYlJVxuIiwgcG9ydGZvbGlvUmV0dXJuICogMTAwKTsKICAgICAgICBTeXN0ZW0ub3V0LnByaW50ZigiUG9ydGZvbGlvIFJpc2sgKFN0ZCBEZXYpOiAlLjJmJSVcbiIsIHBvcnRmb2xpb1N0ZCAqIDEwMCk7CiAgICAgICAgU3lzdGVtLm91dC5wcmludGYoIkRpdmVyc2lmaWNhdGlvbiBCZW5lZml0OiAlLjJmJSVcbiIsIGRpdmVyc2lmaWNhdGlvbkJlbmVmaXQgKiAxMDApOwogICAgfQp9",
+							"AQAAAAAAAAABAAAAAAAAAAAAAADREgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							9,
+							1,
+							"paste",
+							null,
+							"AQAAAAAAAAAAAAAAuRQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+						]
+					]
+				},
+				{
+					"file": "/C/Users/user/Desktop/Masters/Part 2/JavaRun.sublime-build",
+					"settings":
+					{
+						"buffer_size": 192,
+						"encoding": "UTF-8",
+						"line_ending": "Windows",
+						"name": "untitled.sublime-build"
+					},
+					"undo_stack":
+					[
+						[
+							1,
+							1,
+							"insert_snippet",
+							{
+								"contents": "{\n\t\"shell_cmd\": \"${0:make}\"\n}\n"
+							},
+							"AQAAAAAAAAAAAAAAGQAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							6,
+							1,
+							"paste",
+							null,
+							"AQAAAAAAAAAAAAAAwAAAAAAAAAAZAAAAewoJInNoZWxsX2NtZCI6ICJtYWtlIgp9Cg",
+							"AQAAAAAAAAABAAAAGQAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+						]
+					]
+				}
+			],
+			"build_system": "Packages/Java/JavaC.sublime-build",
+			"build_system_choices":
+			[
+				[
+					[
+						[
+							"Packages/Java/Ant.sublime-build",
+							""
+						],
+						[
+							"Packages/Java/JavaC.sublime-build",
+							""
+						]
+					],
+					[
+						"Packages/Java/JavaC.sublime-build",
+						""
+					]
+				]
+			],
+			"build_varint": "",
+			"command_palette":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"console":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"distraction_free":
+			{
+				"menu_visible": true,
+				"show_minimap": false,
+				"show_open_files": false,
+				"show_tabs": false,
+				"side_bar_visible": false,
+				"status_bar_visible": false
+			},
+			"file_history":
+			[
+				"/C/Users/user/Desktop/Masters/Part 2/Java/sublime_text_build_4200_x64/Data/Packages/User/JavaRun",
+				"/C/Users/user/Desktop/Masters/Part 2/HelloWorld.java",
+				"/C/Users/user/Desktop/Masters/Part 2/JavaRun.sublime-build",
+				"/C/Users/user/Desktop/Masters/Part 2/Java/class helloclas {"
+			],
+			"find":
+			{
+				"height": 0.0
+			},
+			"find_in_files":
+			{
+				"height": 0.0,
+				"where_history":
+				[
+				]
+			},
+			"find_state":
+			{
+				"case_sensitive": false,
+				"find_history":
+				[
+				],
+				"highlight": true,
+				"in_selection": false,
+				"preserve_case": false,
+				"regex": false,
+				"replace_history":
+				[
+				],
+				"reverse": false,
+				"scrollbar_highlights": true,
+				"show_context": true,
+				"use_buffer2": true,
+				"use_gitignore": true,
+				"whole_word": false,
+				"wrap": true
+			},
+			"groups":
+			[
+				{
+					"sheets":
+					[
+						{
+							"buffer": 0,
+							"file": "/C/Users/user/Desktop/Masters/Part 2/HelloWorld.java",
+							"semi_transient": false,
+							"settings":
+							{
+								"buffer_size": 116,
+								"regions":
+								{
+								},
+								"selection":
+								[
+									[
+										116,
+										116
+									]
+								],
+								"settings":
+								{
+									"syntax": "Packages/Java/Java.sublime-syntax",
+									"tab_size": 4,
+									"translate_tabs_to_spaces": true
+								},
+								"translation.x": 0.0,
+								"translation.y": 0.0,
+								"zoom_level": 1.0
+							},
+							"stack_index": 5,
+							"stack_multiselect": false,
+							"type": "text"
+						},
+						{
+							"buffer": 1,
+							"file": "/C/Users/user/Desktop/Masters/Part 2/PortfolioOptimizer.java",
+							"semi_transient": false,
+							"settings":
+							{
+								"buffer_size": 5534,
+								"regions":
+								{
+								},
+								"selection":
+								[
+									[
+										663,
+										663
+									]
+								],
+								"settings":
+								{
+									"auto_name": "/**",
+									"syntax": "Packages/Java/Java.sublime-syntax",
+									"tab_size": 4,
+									"translate_tabs_to_spaces": true
+								},
+								"translation.x": 0.0,
+								"translation.y": 0.0,
+								"zoom_level": 1.0
+							},
+							"stack_index": 2,
+							"stack_multiselect": false,
+							"type": "text"
+						},
+						{
+							"buffer": 2,
+							"file": "/C/Users/user/Desktop/Masters/Part 2/.github/workflows/run-optimizer.yml",
+							"semi_transient": false,
+							"settings":
+							{
+								"buffer_size": 897,
+								"regions":
+								{
+								},
+								"selection":
+								[
+									[
+										545,
+										545
+									]
+								],
+								"settings":
+								{
+									"auto_name": "name: Java Portfolio Optimizer Results",
+									"syntax": "Packages/YAML/YAML.sublime-syntax",
+									"tab_size": 2,
+									"translate_tabs_to_spaces": true
+								},
+								"translation.x": 0.0,
+								"translation.y": 99.0,
+								"zoom_level": 1.0
+							},
+							"stack_index": 1,
+							"stack_multiselect": false,
+							"type": "text"
+						},
+						{
+							"buffer": 3,
+							"file": "/C/Users/user/Desktop/Masters/Part 2/.gitignore",
+							"selected": true,
+							"semi_transient": false,
+							"settings":
+							{
+								"buffer_size": 227,
+								"regions":
+								{
+								},
+								"selection":
+								[
+									[
+										227,
+										227
+									]
+								],
+								"settings":
+								{
+									"auto_name": "# Compiled Java files",
+									"syntax": "Packages/Git Formats/Git Ignore.sublime-syntax"
+								},
+								"translation.x": 0.0,
+								"translation.y": 0.0,
+								"zoom_level": 1.0
+							},
+							"stack_index": 0,
+							"stack_multiselect": false,
+							"type": "text"
+						},
+						{
+							"buffer": 4,
+							"file": "/C/Users/user/Desktop/Masters/Part 2/InteractiveOptimizer.java",
+							"semi_transient": false,
+							"settings":
+							{
+								"buffer_size": 5305,
+								"regions":
+								{
+								},
+								"selection":
+								[
+									[
+										5305,
+										5305
+									]
+								],
+								"settings":
+								{
+									"auto_name": "import java.util.Scanner;",
+									"syntax": "Packages/Java/Java.sublime-syntax",
+									"tab_size": 4,
+									"translate_tabs_to_spaces": true
+								},
+								"translation.x": 0.0,
+								"translation.y": 2007.0,
+								"zoom_level": 1.0
+							},
+							"stack_index": 3,
+							"stack_multiselect": false,
+							"type": "text"
+						},
+						{
+							"buffer": 5,
+							"file": "/C/Users/user/Desktop/Masters/Part 2/JavaRun.sublime-build",
+							"semi_transient": false,
+							"settings":
+							{
+								"buffer_size": 192,
+								"regions":
+								{
+								},
+								"selection":
+								[
+									[
+										192,
+										192
+									]
+								],
+								"settings":
+								{
+									"syntax": "Packages/JSON/JSON.sublime-syntax"
+								},
+								"translation.x": 0.0,
+								"translation.y": 0.0,
+								"zoom_level": 1.0
+							},
+							"stack_index": 4,
+							"stack_multiselect": false,
+							"type": "text"
+						}
+					]
+				}
+			],
+			"incremental_find":
+			{
+				"height": 0.0
+			},
+			"input":
+			{
+				"height": 0.0
+			},
+			"layout":
+			{
+				"cells":
+				[
+					[
+						0,
+						0,
+						1,
+						1
+					]
+				],
+				"cols":
+				[
+					0.0,
+					1.0
+				],
+				"rows":
+				[
+					0.0,
+					1.0
+				]
+			},
+			"menu_visible": true,
+			"output.exec":
+			{
+				"height": 206.0,
+				"history":
+				[
+				]
+			},
+			"output.find_results":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"pinned_build_system": "Packages/User/JavaRun.sublime-build",
+			"position": "0,2,3,-32000,-32000,-1,-1,772,2317,114,3131,a65faba7a4703e41b4f5746a84279c8a",
+			"project": "",
+			"replace":
+			{
+				"height": 0.0
+			},
+			"save_all_on_build": true,
+			"select_file":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"select_project":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"select_symbol":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"selected_group": 0,
+			"settings":
+			{
+			},
+			"show_minimap": true,
+			"show_open_files": false,
+			"show_tabs": true,
+			"side_bar_visible": true,
+			"side_bar_width": 150.0,
+			"status_bar_visible": true,
+			"template_settings":
+			{
+			},
+			"window_id": 1,
+			"workspace_name": ""
+		}
+	],
+	"workspaces":
+	{
+		"recent_workspaces":
+		[
+		]
+	}
+}

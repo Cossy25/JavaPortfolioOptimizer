@@ -1,0 +1,12 @@
+# Compiled Java files
+*.class
+
+# Project files that should not be committed
+*.log
+.DS_Store
+
+# Sublime Text cache files
+*.sublime-workspace
+*.sublime-project
+
+# Add any other large files you noticed in the 'git ls-tree' output!

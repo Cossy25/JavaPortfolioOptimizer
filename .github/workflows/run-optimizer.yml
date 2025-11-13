@@ -1,0 +1,29 @@
+name: Java Portfolio Optimizer Results
+
+on: 
+  push:
+    branches: [ main ] # Trigger on pushes to the main branch
+  workflow_dispatch: {} # Allows manual running from the GitHub UI
+
+jobs:
+  run_java_program:
+    runs-on: ubuntu-latest # Use a standard virtual Linux environment
+    
+    steps:
+    - uses: actions/checkout@v4 # Step 1: Clone the repository code
+    
+    - name: Set up Java Environment
+      uses: actions/setup-java@v4
+      with:
+        java-version: '17' # Use a modern Java version
+        distribution: 'temurin'
+        
+    - name: Compile and Run Portfolio Optimizer
+      run: |
+        # Compile the Java file
+        echo "Starting compilation..."
+        javac PortfolioOptimizer.java 
+        
+        # Run the compiled Java class and print the results (This is your output!)
+        echo "Executing program and fetching results..."
+        java PortfolioOptimizer
